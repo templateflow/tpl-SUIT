@@ -2,13 +2,13 @@
   "Authors": [
     "Diedrichsen J"
   ],
-  "BIDSVersion": "1.1.0",
+  "BIDSVersion": "1.11.0",
   "Curators": [
     "Diedrichsen J",
     "Esteban O"
   ],
   "Identifier": "SUIT",
-  "License": "See LICENSE file",
+  "License": "CC-BY-NC-3.0",
   "Name": "Spatially Unbiased Infratentorial Template (SUIT)",
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.neuroimage.2006.05.056",
@@ -16,7 +16,7 @@
     "http://www.diedrichsenlab.org/imaging/suit.htm"
   ],
   "Species": "Homo sapiens",
-  "TemplateFlowVersion": "1.0.0",
+  "TemplateFlowVersion": "2.0.0",
   "res": {
     "1": {
       "origin": [

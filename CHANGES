@@ -1,3 +1,41 @@
+2.0.0 2026-12-09
+  - File names follow TemplateFlow 2.0 (BIDS 1.11.0): 8 files renamed. .renames.tsv
+    lists the former names, which the TemplateFlow client serves, with a warning,
+    until its version 27.0.
+  - template_description.json: BIDSVersion 1.11.0, TemplateFlowVersion 2.0.0.
+  - Licenses: License CC-BY-NC-3.0 (was 'See LICENSE file'); LICENSE starts with its
+    SPDX-License-Identifier line.
+  - Atlases: tpl-SUIT_atlases.tsv describes the atlases (each row generates its
+    atlas-<label>_description.json); fields of the atlas as a whole left 2 JSON
+    sidecars.
+  - Rewritten: README.md.
+  - New files: docs/atlases/Buckner2011.md, docs/atlases/Diedrichsen2009.md,
+    tpl-SUIT_atlas-Buckner2011_seg-17n_res-1_stat-confidence_statmap.json,
+    tpl-SUIT_atlas-Buckner2011_seg-7n_res-1_stat-confidence_statmap.json,
+    tpl-SUIT_atlas-Diedrichsen2009_probseg.tsv.
+
+## Wed Dec  9 00:00:00 2026 - T1w from the lab's file; label tables
+The T1w is written again from the lab's file, tpl-SUIT/tpl-SUIT_T1w.nii at commit 6857dfa of
+https://github.com/DiedrichsenLab/cerebellar_atlases (scripts/copy_t1w.py): its stored int16
+values and scaling (scl_slope 0.0100635, scl_inter 0), which read as the lab's values from 0 to
+329.75. The copy of April 2024 held their integer part: 330 distinct values instead of about
+30,900, and the 57,707 voxels below 1 had become 0.
+Label tables (scripts/fix_label_tables.py for the GIFTI files; the TSV files edited by hand):
+- atlas-Buckner2011_seg-17n_dseg.label.gii: a new entry for key 17, Network_17, which 2,395
+  vertices carry, with the colour of the lab's atl-Buckner17.lut (1.0, 0.494, 0.51).
+- atlas-Diedrichsen2009_dseg.label.gii: a new entry for key 28, Right_X (190 vertices), with
+  the colour of the lab's atl-Anatom.lut (1.0, 0.0, 0.6).
+- atlas-Buckner2011_seg-7n_dseg.label.gii and atlas-Buckner2011_seg-7n_dseg.tsv: label 6,
+  "Netowrk6", becomes "Network6".
+- atlas-Buckner2011_seg-17n_dseg.tsv: labels 8 and 9, "Networks_8" and "Networks_9", become
+  "Network_8" and "Network_9", as the lab's LUT and GIFTI files name them.
+- atlas-Buckner2011_seg-7n_dseg.tsv: the colours of labels 1 and 7, #771286 and #cc3e4e,
+  become #781286 and #cd3e4e, the colours of FreeSurfer's 7-network table, which the lab's
+  LUT and GIFTI files carry.
+The data arrays of the GIFTI files are unchanged. The other images keep their data:
+scripts/set_xform_codes.py rewrites only their sform and qform codes. Every image now carries
+sform and qform code 5 (template) instead of 4 (MNI152): SUIT space is not MNI-152 space.
+
 
 ## Fri Apr 12 00:00:00 2024 - TemplateFlow Manager Upload
 Populated contents after NIfTI sanitizing by the TF Manager.

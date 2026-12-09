@@ -1,3 +1,0 @@
-{
-  "Description": "Confidence of each voxel's assignment to its network in the 7-network parcellation of Buckner et al. (2011): silhouette values, from -1 to 1 as Yeo et al. (2011) define them (formerly stat-confidence_dseg); not labels."
-}

@@ -13,6 +13,11 @@
     tpl-SUIT_atlas-Buckner2011_seg-17n_res-1_stat-confidence_statmap.json,
     tpl-SUIT_atlas-Buckner2011_seg-7n_res-1_stat-confidence_statmap.json,
     tpl-SUIT_atlas-Diedrichsen2009_probseg.tsv.
+  - tpl-SUIT_atlas-Buckner2011_seg-7n_res-1_dseg.nii.gz,
+    tpl-SUIT_atlas-Buckner2011_seg-17n_res-1_dseg.nii.gz and
+    tpl-SUIT_atlas-Diedrichsen2009_res-1_dseg.nii.gz: stored as int16 without scaling
+    instead of uint8, as TemplateFlow 2.0 stores every segmentation
+    (scripts/set_storage.py); the labels are the same. README.md says so.
 
 ## Wed Dec  9 00:00:00 2026 - T1w from the lab's file; label tables
 The T1w is written again from the lab's file, tpl-SUIT/tpl-SUIT_T1w.nii at commit 6857dfa of

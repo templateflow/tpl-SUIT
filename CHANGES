@@ -1,3 +1,19 @@
+2.0.0 2026-12-09
+  - File names follow TemplateFlow 2.0 (BIDS 1.11.0): 8 files renamed. .renames.tsv
+    lists the former names, which the TemplateFlow client serves, with a warning,
+    until its version 27.0.
+  - template_description.json: BIDSVersion 1.11.0, TemplateFlowVersion 2.0.0.
+  - Licenses: License CC-BY-NC-3.0 (was 'See LICENSE file'); LICENSE starts with its
+    SPDX-License-Identifier line.
+  - Atlases: tpl-SUIT_atlases.tsv describes the atlases (each row generates its
+    atlas-<label>_description.json); fields of the atlas as a whole left 2 JSON
+    sidecars.
+  - Rewritten: README.md.
+  - New files: docs/atlases/Buckner2011.md, docs/atlases/Diedrichsen2009.md,
+    tpl-SUIT_atlas-Buckner2011_seg-17n_res-1_stat-confidence_statmap.json,
+    tpl-SUIT_atlas-Buckner2011_seg-7n_res-1_stat-confidence_statmap.json,
+    tpl-SUIT_atlas-Diedrichsen2009_probseg.tsv.
+
 ## Wed Dec  9 00:00:00 2026 - T1w from the lab's file; label tables
 The T1w is written again from the lab's file, tpl-SUIT/tpl-SUIT_T1w.nii at commit 6857dfa of
 https://github.com/DiedrichsenLab/cerebellar_atlases (scripts/copy_t1w.py): its stored int16

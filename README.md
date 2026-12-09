@@ -94,7 +94,8 @@ mapped onto the flat map.
 
 TemplateFlow took the files from the lab's repository in April 2024 (commit 3617b24), whose data
 files have not changed since, apart from the name of the T1w. The atlas volumes keep the lab's
-values, in RAS orientation, labels as uint8 and probabilities as float32. The copy of the T1w
+values, in RAS orientation, labels as int16 without scaling (uint8 until December 2026;
+`scripts/set_storage.py`) and probabilities as float32. The copy of the T1w
 made then held only the integer part of the lab's values: 330 distinct values instead of 30,893,
 and the 57,707 voxels below 1 had become 0. In December 2026 it was replaced by the lab's file at
 commit 6857dfa, as the lab stores it: int16 with `scl_slope` 0.0100635 and `scl_inter` 0, values

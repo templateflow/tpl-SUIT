@@ -18,6 +18,10 @@
     tpl-SUIT_atlas-Diedrichsen2009_res-1_dseg.nii.gz: stored as int16 without scaling
     instead of uint8, as TemplateFlow 2.0 stores every segmentation
     (scripts/set_storage.py); the labels are the same. README.md says so.
+  - atlas-Buckner2011_seg-{7n,17n}_dseg.label.gii and atlas-Diedrichsen2009_dseg.label.gii:
+    the labels are stored as int32, the type the GIFTI format sets for label files (section
+    13.3), instead of the lab's uint8 (scripts/set_label_int32.py); the values and the label
+    tables are the same. README.md says so.
 
 ## Wed Dec  9 00:00:00 2026 - T1w from the lab's file; label tables
 The T1w is written again from the lab's file, tpl-SUIT/tpl-SUIT_T1w.nii at commit 6857dfa of

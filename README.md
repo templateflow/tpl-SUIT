@@ -103,6 +103,9 @@ from 0 to 329.75 (`scripts/copy_t1w.py`). The same fix added two entries missing
 tables of the GIFTI files and corrected slips of the lab's tables (`CHANGES` lists each), and set
 the NIfTI sform and qform codes of every image to 5 (template) instead of 4 (MNI152): SUIT space
 is not MNI-152 space.
+The three GIFTI label files store their labels as int32, the type the GIFTI format sets for
+label files, instead of the lab's uint8 (December 2026, `scripts/set_label_int32.py`); their
+values are the same.
 
 In TemplateFlow 2.0, the confidence maps of Buckner2011, formerly `stat-confidence_dseg`, are
 `stat-confidence_statmap`: silhouette values from -1 to 1, not labels. `stat` and `statmap` are

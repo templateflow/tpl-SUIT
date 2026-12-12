@@ -1,39 +1,9 @@
-# Buckner2011: resting-state networks of the cerebellum
+# Buckner2011 in SUIT
 
-Buckner et al. (2011) assigned each voxel of the cerebellum to the cerebral network, out of the 7
-or the 17 networks of Yeo et al. (2011), with the most similar pattern of resting-state functional
-connectivity, from the data of 1,000 participants. This is the version the Diedrichsen lab aligned
-to SUIT: one parcellation into 7 networks (`seg-7n`) and one into 17 (`seg-17n`), each with a map
-of the confidence of the assignment.
-
-## Methods
-
-The participants were 1,000 clinically normal, English-speaking young adults, scanned during
-eyes-open rest on matched 3 T Siemens Tim Trio scanners and divided into a discovery and a
-replication sample (mean age 21.3 years in both; 42.6% and 42.8% male). The functional images
-(gradient-echo EPI, TR 3,000 ms, TE 30 ms, flip angle 85°, 3 mm voxels) covered the whole brain,
-cerebellum included. For each cerebellar voxel, the authors estimated its profile of connectivity
-to 1,175 cortical regions, and a winner-take-all algorithm assigned it to one cerebral network
-(Buckner et al., 2011). The authors' maps are in the MNI152 space of FSL.
-
-By 2015, the Diedrichsen lab had written: "With Randy Buckner's permission, we have now prepared a
-version of these maps aligned to the SUIT template. While the MNI space alignment used in Buckner et
-al. (2011) and SUIT alignment are roughly identical, there are some smaller non-linear differences
-between the two templates, which we here corrected for. We have also used a cerebellar mask that is
-based on the SUIT isolation, which lies somewhere between the "loose" and the "tight" mask presented
-in Buckner et al. (2011)." The lab does not say how it resampled the maps.
-
-The confidence maps hold, for each voxel, the silhouette of its assignment (Buckner et al., 2011,
-Fig. 10): how similar its connectivity profile is to those of its network, compared with the next
-closest network. Silhouettes lie between -1 and 1; the larger, the more confident the assignment,
-and a negative value means that the voxel is on average closer to the next closest network (Yeo et
-al., 2011). Regions near network boundaries are less confident. Here they range from -0.067 to
-0.61 (7 networks) and from -0.075 to 0.59 (17 networks), with medians of 0.23 and 0.17 in the
-labelled voxels. The lab's README and atlas description mention only the two parcellations.
-
-The confidence maps do not share the masks of the parcellations: the 7-network map is 0 in 1,418
-labelled voxels, and both maps extend past the labelled voxels. The lab does not say how it made
-them.
+`tf::docs/atlases/Buckner2011.md` describes the atlas of Buckner et al. (2011), the parcellations
+of the cerebellum into the 7 and the 17 resting-state networks of Yeo et al. (2011), with maps of
+the confidence of the assignment. SUIT holds the version the Diedrichsen lab aligned to SUIT: one
+parcellation into 7 networks (`seg-7n`) and one into 17 (`seg-17n`), each with its confidence map.
 
 ## Files
 
@@ -51,6 +21,21 @@ them.
   `atl-Buckner17_desc-confid_space-SUIT.nii`). Before TemplateFlow 2.0 they were named
   `stat-confidence_dseg`.
 
+By 2015, the Diedrichsen lab had written: "With Randy Buckner's permission, we have now prepared a
+version of these maps aligned to the SUIT template. While the MNI space alignment used in Buckner et
+al. (2011) and SUIT alignment are roughly identical, there are some smaller non-linear differences
+between the two templates, which we here corrected for. We have also used a cerebellar mask that is
+based on the SUIT isolation, which lies somewhere between the "loose" and the "tight" mask presented
+in Buckner et al. (2011)." The lab does not say how it resampled the maps.
+
+The 7-network confidence map holds the authors' silhouettes: each of its 242,938 distinct values
+occurs in their loose-mask 7-network confidence map in FreeSurfer's distribution. The 17-network map
+shares fewer than 1% of its values with the authors' maps. The two maps range from -0.067 to 0.61 (7
+networks) and from -0.075 to 0.59 (17 networks), with medians of 0.23 and 0.17 in the labelled
+voxels. The lab's README and atlas description mention only the two parcellations. The confidence
+maps do not share the masks of the parcellations: the 7-network map is 0 in 1,418 labelled voxels,
+and both maps extend past the labelled voxels. The lab does not say how it made them.
+
 In December 2026, TemplateFlow corrected the lab's tables: the label table of the 17-network GIFTI
 file gained Network_17 (2,395 vertices), with the colour of the lab's `atl-Buckner17.lut`;
 "Netowrk6" became "Network6"; "Networks_8" and "Networks_9" became "Network_8" and "Network_9",
@@ -67,7 +52,10 @@ its GitHub repository (https://github.com/DiedrichsenLab/cerebellar_atlases, dir
 
 CC BY-NC 3.0 (`CC-BY-NC-3.0`; Creative Commons Attribution-NonCommercial 3.0 Unported), which the
 lab's `LICENSE` of the template states for "The SUIT template, associated files and atlases".
-FreeSurfer's distribution of the authors' maps states no licence.
+FreeSurfer's distribution of the authors' maps states no licence. Its text is the template's
+`LICENSE`. The README of the lab's atlas collection says that "If not otherwise noted in the
+contributing paper, the atlases are distributed under a Creative Commons CC BY (Attribution)
+license"; tpl-MNI152NLin6Asym applies CC BY 4.0 to its copies of the lab's maps.
 
 ## References
 

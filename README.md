@@ -81,14 +81,15 @@ Diedrichsen2009, the probabilistic atlas of the cerebellum (Diedrichsen et al., 
 lobular compartments, drawn by hand on the scans of 20 other young adults, and the deep cerebellar
 nuclei (6 labels), drawn on 7 T scans of 23 participants (Diedrichsen et al., 2011): one
 probability map per label and a maximum-probability map.
-[docs/atlases/Diedrichsen2009.md](docs/atlases/Diedrichsen2009.md) describes how it was made and
-evaluated.
+[docs/atlases/Diedrichsen2009.md](docs/atlases/Diedrichsen2009.md) describes SUIT's copy;
+`tf::docs/atlases/Diedrichsen2009.md`, in the TemplateFlow Archive, describes how the atlas was
+made and evaluated.
 
 Buckner2011 assigns each cerebellar voxel to the cerebral network, out of 7 or 17, with the most
 similar resting-state connectivity, from 1,000 participants (Buckner et al., 2011), in the version
 the lab aligned to SUIT; each parcellation comes with a map of the confidence of the assignment.
-[docs/atlases/Buckner2011.md](docs/atlases/Buckner2011.md) describes it. Both atlases are also
-mapped onto the flat map.
+[docs/atlases/Buckner2011.md](docs/atlases/Buckner2011.md) describes SUIT's copy, and
+`tf::docs/atlases/Buckner2011.md` the atlas. Both atlases are also mapped onto the flat map.
 
 ## Files
 

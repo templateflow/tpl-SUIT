@@ -1,9 +1,0 @@
-old_path	new_path
-tpl-SUIT_T1w.nii.gz	tpl-SUIT_res-1_T1w.nii.gz
-tpl-SUIT_atlas-Buckner2011_seg-17n_dseg.nii.gz	tpl-SUIT_atlas-Buckner2011_seg-17n_res-1_dseg.nii.gz
-tpl-SUIT_atlas-Buckner2011_seg-17n_stat-confidence_dseg.nii.gz	tpl-SUIT_atlas-Buckner2011_seg-17n_res-1_stat-confidence_statmap.nii.gz
-tpl-SUIT_atlas-Buckner2011_seg-7n_dseg.nii.gz	tpl-SUIT_atlas-Buckner2011_seg-7n_res-1_dseg.nii.gz
-tpl-SUIT_atlas-Buckner2011_seg-7n_stat-confidence_dseg.nii.gz	tpl-SUIT_atlas-Buckner2011_seg-7n_res-1_stat-confidence_statmap.nii.gz
-tpl-SUIT_atlas-Diedrichsen2009_dseg.nii.gz	tpl-SUIT_atlas-Diedrichsen2009_res-1_dseg.nii.gz
-tpl-SUIT_atlas-Diedrichsen2009_probseg.nii.gz	tpl-SUIT_atlas-Diedrichsen2009_res-1_probseg.nii.gz
-tpl-SUIT_sulc.shape.gii	tpl-SUIT_curv.shape.gii
